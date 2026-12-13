@@ -1,0 +1,15 @@
+body{background:#faf6ee}
+.nav-ks{background:linear-gradient(90deg,#7a1f1f,#b8860b)}
+.hero{background:linear-gradient(135deg,#7a1f1f,#c9a227);color:#fff;border-radius:1rem;padding:3rem 1.5rem}
+.card-k{border:0;border-radius:1rem;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.1);transition:transform .2s}
+.card-k:hover{transform:translateY(-4px)}
+.card-k img,.foto-ph{width:100%;height:280px;object-fit:cover}
+.foto-ph{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#7a1f1f,#c9a227);color:#fff;font-size:4rem;font-weight:700}
+.thumb{width:48px;height:48px;border-radius:50%;object-fit:cover;font-size:1rem}
+.podium{display:flex;align-items:flex-end;justify-content:center;gap:1rem;margin-bottom:1.5rem}
+.podium .p{text-align:center;background:#fff;border-radius:1rem;padding:1rem;width:30%;box-shadow:0 4px 14px rgba(0,0,0,.1)}
+.podium .p1{padding-bottom:3rem;border-top:6px solid gold}
+.podium .p2{padding-bottom:1.5rem;border-top:6px solid silver}
+.podium .p3{border-top:6px solid #cd7f32}
+.podium .thumb{width:80px;height:80px;font-size:2rem}
+.btn-ks{background:#7a1f1f;color:#fff}.btn-ks:hover{background:#5c1414;color:#fff}
